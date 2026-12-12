@@ -128,7 +128,7 @@
 
               mixFodDeps = pkgs.beamPackages.fetchMixDeps {
                 inherit (finalAttrs) pname version src;
-                hash = "sha256-AGfQIOJ+j85TSBkHOCgR2vSKsR+hPLxSYjaOeGrm6uM=";
+                hash = "sha256-sbgUgA8frwY+inzPzM1iZ0LxouS0t4plWTLNgRwP9vQ=";
               };
 
               # Build the SQLite NIF locally instead of downloading prebuilt code.
